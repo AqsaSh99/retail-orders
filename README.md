@@ -19,7 +19,7 @@ You need Python and an email account that can send through SMTP. The project was
 **1. Clone the repository and open the folder**
 
 ```
-git clone <repository-url>
+git clone https://github.com/AqsaSh99/retail-orders.git
 cd retail-orders
 ```
 
