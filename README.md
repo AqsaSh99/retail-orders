@@ -93,3 +93,8 @@ With the sample file, you should see 52 rows loaded, 4 older duplicates removed,
 
 - If the run fails, the error is logged and emailed, and the script ends with exit code 1.
 - If the email cannot be sent, the error is logged and any CSV files already created are kept.
+
+## Copyright
+
+© 2026 AQSA SHEIKH. All rights reserved.
+This project was created for a job application. Please do not reuse it without permission.
