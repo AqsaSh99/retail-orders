@@ -1,0 +1,9 @@
+# Private settings and passwords
+.env
+
+# Python environment and cache
+.venv/
+__pycache__/
+
+# Log files
+*.log
