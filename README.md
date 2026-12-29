@@ -97,4 +97,4 @@ With the sample file, you should see 52 rows loaded, 4 older duplicates removed,
 ## Copyright
 
 © 2026 AQSA SHEIKH. All rights reserved.
-This project was created for a job application. Please do not reuse it without permission.
+This project was created for a particular task. Please do not reuse it without permission.
