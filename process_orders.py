@@ -20,7 +20,7 @@ REQUIRED_COLUMNS = ["order_id", "updated_at", "store_id", "sku", "qty", "unit_pr
 logger = logging.getLogger("process_orders")
 
 def setup_logging():
-    """Send log messages to both the console and the lg file."""
+    """Send log messages to both the console and the log file."""
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s %(levelname)s %(message)s",
